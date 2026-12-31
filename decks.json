@@ -243,12 +243,6 @@
       "url": "https://moxfield.com/decks/YsKiAQF4P3aPugU_Bn8V4g"
     },
     {
-      "name": "Mother on Mana-Dorks",
-      "commander": "Galadriel, Light of Valinor",
-      "colors": "GWU",
-      "url": "https://moxfield.com/decks/qcOiAUBumHOZ94Sevb2N-g"
-    },
-    {
       "name": "Outlaws rule the World",
       "commander": "Vihaan, Goldwaker",
       "colors": "RWB",
@@ -271,6 +265,12 @@
       "commander": "Radagast of Rhosgobel",
       "colors": "G",
       "url": "https://moxfield.com/decks/fcmiAQerr3WWogoTB0G3tQ"
+    },
+    {
+      "name": "Mother of Mana-Dorks",
+      "commander": "Galadriel, Light of Valinor",
+      "colors": "WUG",
+      "url": "https://moxfield.com/decks/qcOiAUBumHOZ94Sevb2N-g"
     }
   ]
 }
