@@ -1,0 +1,270 @@
+{
+  "pre": [
+    {
+      "name": "Necron Dynasties",
+      "commander": "Szarekh, the Silent King",
+      "jahr": 2022,
+      "edition": "Warhammer 40,000",
+      "url": "https://moxfield.com/decks/8ufvofa2ZkWCvXRR1lCFKQ",
+      "colors": "B"
+    },
+    {
+      "name": "Tyranid Swarm",
+      "commander": "The Swarmlord",
+      "jahr": 2022,
+      "edition": "Warhammer 40,000",
+      "url": "https://moxfield.com/decks/IXssBxzerEmQEWWklVWQtA",
+      "colors": "GUR"
+    },
+    {
+      "name": "Forces of the Imperium",
+      "commander": "Inquisitor Greyfax",
+      "jahr": 2022,
+      "edition": "Warhammer 40,000",
+      "url": "https://moxfield.com/decks/pkvfXrVXCkyG5L3OzShe2Q",
+      "colors": "WUB"
+    },
+    {
+      "name": "The Ruinous Powers",
+      "commander": "Abaddon the Despoiler",
+      "jahr": 2022,
+      "edition": "Warhammer 40,000",
+      "url": "https://moxfield.com/decks/Co8GiCNRIUqzCJBzpdRaAg",
+      "colors": "UBR"
+    },
+    {
+      "name": "Eldrazi Incursion",
+      "commander": "Ulalek, Fused Atrocity",
+      "jahr": 2024,
+      "edition": "Modern Horizons 3",
+      "url": "https://moxfield.com/decks/guLGf5HBmUyrqbttAnng-A",
+      "colors": "WUBRG"
+    },
+    {
+      "name": "Tricky Terrain",
+      "commander": "Omo, Queen of Vesuva",
+      "jahr": 2024,
+      "edition": "Modern Horizons 3",
+      "url": "https://moxfield.com/decks/GBX3VBGJH0ezo5sOEy53aQ",
+      "colors": "GU"
+    },
+    {
+      "name": "Creative Energy",
+      "commander": "Satya, Aetherflux Genius",
+      "jahr": 2024,
+      "edition": "Modern Horizons 3",
+      "url": "https://moxfield.com/decks/IDfskZ7CAE2kBVwbWv3cpQ",
+      "colors": "WUR"
+    },
+    {
+      "name": "Graveyard Overdrive",
+      "commander": "Disa the Restless",
+      "jahr": 2024,
+      "edition": "Modern Horizons 3",
+      "url": "https://moxfield.com/decks/p9lI8QQGH0eEeJmaPX0KVQ",
+      "colors": "BRG"
+    },
+    {
+      "name": "Deep Clue Sea",
+      "commander": "Morska, Undersea Sleuth",
+      "jahr": 2024,
+      "edition": "Murders at Karlov Manor",
+      "url": "https://moxfield.com/decks/kudcIOMGwkuN0hi99q10MQ",
+      "colors": "GWU"
+    },
+    {
+      "name": "Revenant Recon",
+      "commander": "Mirko, Obsessive Theorist",
+      "jahr": 2024,
+      "edition": "Murders at Karlov Manor",
+      "url": "https://moxfield.com/decks/iGDLYBkYqEGQOinzm-807g",
+      "colors": "UB"
+    },
+    {
+      "name": "Counterpunch",
+      "commander": "Ghave, Guru of Spores",
+      "jahr": 2011,
+      "edition": "Commander 2011",
+      "url": "https://moxfield.com/decks/cQBv30b2bE6sgTM_YaeNQQ",
+      "colors": "WBG"
+    },
+    {
+      "name": "Heavenly Inferno",
+      "commander": "Kaalia of the Vast",
+      "jahr": 2011,
+      "edition": "Commander 2011",
+      "url": "https://moxfield.com/decks/RTMMomJxi0iK-r6ZDzBXeQ",
+      "colors": "WBR"
+    },
+    {
+      "name": "Mirror Mastery",
+      "commander": "Riku of Two Reflections",
+      "jahr": 2011,
+      "edition": "Commander 2011",
+      "url": "https://moxfield.com/decks/70auYSm75E-Iwf4Oc0g7Lg",
+      "colors": "GUR"
+    },
+    {
+      "name": "Political Puppets",
+      "commander": "Zedruu the Greathearted",
+      "jahr": 2011,
+      "edition": "Commander 2011",
+      "url": "https://moxfield.com/decks/Hq90LxdWMUCbrG9fdU3HaQ",
+      "colors": "WUR"
+    },
+    {
+      "name": "Devour for Power",
+      "commander": "The Mimeoplasm",
+      "jahr": 2011,
+      "edition": "Commander 2011",
+      "url": "https://moxfield.com/decks/oOJLhXA4CUGsh8mxlF00IA",
+      "colors": "UBG"
+    },
+    {
+      "name": "Evasive Maneuvers",
+      "commander": "Derevi, Empyrial Tactician",
+      "jahr": 2013,
+      "edition": "Commander 2013",
+      "url": "https://moxfield.com/decks/m49dNeYETUm9-zfp4Q1FTA",
+      "colors": "GWU"
+    },
+    {
+      "name": "Eternal Bargain",
+      "commander": "Oloro, Ageless Ascetic",
+      "jahr": 2013,
+      "edition": "Commander 2013",
+      "url": "https://moxfield.com/decks/S2lFhE-IPUe6etycgIBVow",
+      "colors": "WUB"
+    },
+    {
+      "name": "Mind Seize",
+      "commander": "Jeleva, Nephalia's Scourge",
+      "jahr": 2013,
+      "edition": "Commander 2013",
+      "url": "https://moxfield.com/decks/caPxDQM6Zk6R7MNuhVVXqA",
+      "colors": "UBR"
+    },
+    {
+      "name": "Power Hungry",
+      "commander": "Prossh, Skyraider of Kher",
+      "jahr": 2013,
+      "edition": "Commander 2013",
+      "url": "https://moxfield.com/decks/O3zgKgwidEaOkEc0KeyRow",
+      "colors": "BRG"
+    },
+    {
+      "name": "Nature of the Beast",
+      "commander": "Marath, Will of the Wild",
+      "jahr": 2013,
+      "edition": "Commander 2013",
+      "url": "https://moxfield.com/decks/qd28JYqCYUKhJtheTNKx6A",
+      "colors": "RGW"
+    }
+  ],
+  "b2": [
+    {
+      "name": "Clue Generator Morska",
+      "commander": "Morska, Undersea Sleuth",
+      "colors": "GWU",
+      "url": "https://moxfield.com/decks/XsKiAf7GEHSPW_wMtdpcgA"
+    },
+    {
+      "name": "Edward Treasure Hunter",
+      "commander": "Edward Kenway",
+      "colors": "UBR",
+      "url": "https://moxfield.com/decks/a7Z3RTPGVUmkM6DL2Y4QqA"
+    },
+    {
+      "name": "Saheeli Energie",
+      "commander": "Saheeli, Radiant Creator",
+      "colors": "GUR",
+      "url": "https://moxfield.com/decks/X8KiAfe_pHWmPrLkmoyg9w"
+    },
+    {
+      "name": "Feel Nature's Wrath",
+      "commander": "Multani, Yavimaya's Avatar",
+      "colors": "G",
+      "url": "https://moxfield.com/decks/T8OiATCBtn6jPtqb7r1gMw"
+    },
+    {
+      "name": "Rsing from the depths",
+      "commander": "Kiora, Sovereign of the Deep",
+      "colors": "GU",
+      "url": "https://moxfield.com/decks/T8OiATL4J3qIPQ2ZgdV44g"
+    },
+    {
+      "name": "Flamewar",
+      "commander": "Flamewar, Brash Veteran",
+      "colors": "BR",
+      "url": "https://moxfield.com/decks/ssOiAf04gXy_eTGKyoVxeA"
+    },
+    {
+      "name": "Golems and one Elephant",
+      "commander": "Malcator, Purity Overseer",
+      "colors": "WU",
+      "url": "https://moxfield.com/decks/tMOiAXgwvnqtyb3ZlCIXCg"
+    },
+    {
+      "name": "Hellish Madness",
+      "commander": "Blim, Comedic Genius",
+      "colors": "BR",
+      "url": "https://moxfield.com/decks/qMOiAU68q3mmUTp3SwozBw"
+    },
+    {
+      "name": "Raphael the Dealmaker",
+      "commander": "Raphael, Fiendish Savior",
+      "colors": "BR",
+      "url": "https://moxfield.com/decks/sMOiAY-oy3GNr7RDw7aTlw"
+    },
+    {
+      "name": "The many Faces of Roalesk",
+      "commander": "Roalesk, Apex Hybrid",
+      "colors": "GU",
+      "url": "https://moxfield.com/decks/p8OiAWbxgn2ibEaAdnC7mg"
+    },
+    {
+      "name": "Wolfpack",
+      "commander": "Chief of the Wilds",
+      "colors": "BG",
+      "url": "https://moxfield.com/decks/s8OiAe4aqXObqFvD2pptjA"
+    }
+  ],
+  "b3": [
+    {
+      "name": "Cyclonus Takes the Initiative",
+      "commander": "Cyclonus, the Saboteur",
+      "colors": "UB",
+      "url": "https://moxfield.com/decks/YsKiAbzZbHeNH0jULKk0gQ"
+    },
+    {
+      "name": "Salt Extractor 2000",
+      "commander": "Tokka & Rahzar, Terrible Twos",
+      "colors": "BR",
+      "url": "https://moxfield.com/decks/YsKiAQF4P3aPugU_Bn8V4g"
+    },
+    {
+      "name": "Mother on Mana-Dorks",
+      "commander": "Galadriel, Light of Valinor",
+      "colors": "GWU",
+      "url": "https://moxfield.com/decks/qcOiAUBumHOZ94Sevb2N-g"
+    },
+    {
+      "name": "Outlaws rule the World",
+      "commander": "Vihaan, Goldwaker",
+      "colors": "RWB",
+      "url": "https://moxfield.com/decks/tcOiAd4JBXqrKKfDNagpzQ"
+    },
+    {
+      "name": "Indestructible Moon Dancer",
+      "commander": "Trelasarra, Moon Dancer",
+      "colors": "GW",
+      "url": "https://moxfield.com/decks/r8OiAasCmXmFubgJJilMlQ"
+    },
+    {
+      "name": "Tyranid Copycat",
+      "commander": "Magus Lucea Kane",
+      "colors": "GUR",
+      "url": "https://moxfield.com/decks/scOiAZq-AXGLT9pSwwbAlQ"
+    }
+  ]
+}
