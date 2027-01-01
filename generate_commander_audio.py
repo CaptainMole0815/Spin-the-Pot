@@ -73,15 +73,25 @@ def spoken(line):
     line=re.sub(r"\b(untap|tap):",lambda m:m[1].capitalize()+".",line)
     line=re.sub(r"\(([^()]*)\)",r" \1",line)
     return re.sub(r"\s+"," ",line).strip()
-def lines_for(card,name):
+def double_sided(card):
+    faces=card.get("card_faces",[])
+    return len(faces)==2 and all(f.get("image_uris",{}).get("normal") or f.get("image_uris",{}).get("large") for f in faces)
+def lines_for(card,name,face=None):
+    if face is not None:
+        f=card["card_faces"][face]
+        display=name if face==0 else f.get("printed_name") or f["name"]
+        text=f.get("oracle_text","")
+        if f.get("name") and f["name"]!=display and display in (f.get("printed_name"),f.get("flavor_name")):
+            text=text.replace(f["name"],display)
+        return [display+"."]+[spoken(l) for l in text.splitlines() if l.strip()]
     if card.get("oracle_text") is not None:
         text=card["oracle_text"]
         if card.get("name")!=name and name in [card.get("printed_name"),card.get("flavor_name")]:
             text=text.replace(card["name"],name)
         return [name+"."]+[spoken(l) for l in text.splitlines() if l.strip()]
     lines=[]
-    for face in card.get("card_faces",[]):
-        lines += [face.get("name",name)+"."]+[spoken(l) for l in face.get("oracle_text","").splitlines() if l.strip()]
+    for f in card.get("card_faces",[]):
+        lines += [f.get("name",name)+"."]+[spoken(l) for l in f.get("oracle_text","").splitlines() if l.strip()]
     return lines or [name+"."]
 def batch_lookup(names):
     result={}
@@ -115,23 +125,28 @@ def main():
     fetched=batch_lookup(missing)
     for i,name in enumerate(missing,1):
         try:
-            lines=lines_for(fetched.get(name) or card_lookup(name),name)
-            parts=[]
-            for line in lines:
-                if not line:continue
-                samples,sr=model.create(line,voice="am_michael",speed=.96,lang="en-us")
-                if len(samples):parts += [samples,np.zeros(int(sr*.7),dtype=np.float32)]
-            if not parts:raise ValueError("No audio")
-            dest=out/(slug(name)+".mp3")
-            wavfile=out/(slug(name)+".wav")
-            tempfile=out/(slug(name)+".tmp.mp3")
-            with wave.open(str(wavfile),"wb") as w:
-                w.setparams((1,2,sr,0,"NONE","not compressed"))
-                w.writeframes((np.clip(np.concatenate(parts[:-1]),-1,1)*32767).astype("<i2").tobytes())
-            try:
-                subprocess.run(["ffmpeg","-v","error","-y","-i",str(wavfile),"-c:a","libmp3lame","-b:a","96k",str(tempfile)],check=True)
-                tempfile.replace(dest)
-            finally:wavfile.unlink(missing_ok=True);tempfile.unlink(missing_ok=True)
+            card=fetched.get(name) or card_lookup(name)
+            # Back first: an existing front file means both faces completed.
+            for face in ([1,0] if double_sided(card) else [None]):
+                stem=slug(name)+("-back" if face==1 else "")
+                dest=out/(stem+".mp3")
+                if dest.is_file():continue
+                lines=lines_for(card,name,face)
+                parts=[]
+                for line in lines:
+                    if not line:continue
+                    samples,sr=model.create(line,voice="am_michael",speed=.96,lang="en-us")
+                    if len(samples):parts += [samples,np.zeros(int(sr*.7),dtype=np.float32)]
+                if not parts:raise ValueError("No audio")
+                wavfile=out/(stem+".wav")
+                tempfile=out/(stem+".tmp.mp3")
+                with wave.open(str(wavfile),"wb") as w:
+                    w.setparams((1,2,sr,0,"NONE","not compressed"))
+                    w.writeframes((np.clip(np.concatenate(parts[:-1]),-1,1)*32767).astype("<i2").tobytes())
+                try:
+                    subprocess.run(["ffmpeg","-v","error","-y","-i",str(wavfile),"-c:a","libmp3lame","-b:a","96k",str(tempfile)],check=True)
+                    tempfile.replace(dest)
+                finally:wavfile.unlink(missing_ok=True);tempfile.unlink(missing_ok=True)
             print(f"[{i}/{len(missing)}] {name}",flush=True)
         except Exception as e:
             failures.append(name);print(f"::warning::{name}: {e}",flush=True)
