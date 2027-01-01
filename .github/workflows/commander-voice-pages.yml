@@ -1,0 +1,63 @@
+name: Spin the Pod – Commander Voice and Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: spin-the-pod-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: .kokoro-model
+          key: kokoro-onnx-model-v1.0
+      - uses: actions/cache@v4
+        with:
+          path: commander-audio
+          key: commander-voice-${{ hashFiles('generate_commander_audio.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            commander-voice-${{ hashFiles('generate_commander_audio.py') }}-
+      - name: Install local speech renderer
+        run: |
+          python -m pip install kokoro-onnx==0.7.0
+          if ! command -v ffmpeg >/dev/null || ! command -v curl >/dev/null; then
+            sudo apt-get -qq update
+            sudo apt-get -qq install -y ffmpeg curl
+          fi
+      - name: Generate missing Commander recordings
+        run: python generate_commander_audio.py
+      - name: Stage website
+        run: |
+          mkdir -p _site
+          git archive HEAD | tar -x -C _site
+          rm -rf _site/.github _site/generate_commander_audio.py _site/commander-audio
+          cp -r commander-audio _site/commander-audio
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish site
+        id: deployment
+        uses: actions/deploy-pages@v4
