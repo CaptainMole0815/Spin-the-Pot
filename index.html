@@ -341,8 +341,27 @@ view.innerHTML=`<header><h1 class="portal-heading"><svg class="planeswalker" vie
 const w=document.querySelector('#wheel');rotation=0;draw(w,entries);document.querySelector('#spin').onclick=()=>spin(entries,false);if(pending||lastPreReveal)showCommander(pending||lastPreReveal)}
 let lastPreReveal=null;
 const commanderCache=new Map();
+function normalizedCardName(s){return String(s||'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim()}
+function matchesCardName(card,requested){
+ const names=[card.name,card.printed_name,card.flavor_name];
+ for(const f of card.card_faces||[])names.push(f.name,f.printed_name,f.flavor_name);
+ return names.some(n=>n&&normalizedCardName(n)===normalizedCardName(requested));
+}
+async function lookupCommander(name){
+ const base='https://api.scryfall.com/cards/named?';
+ let response=await fetch(base+'exact='+encodeURIComponent(name));
+ if(response.status===404){
+  response=await fetch(base+'fuzzy='+encodeURIComponent(name));
+  if(!response.ok)throw Error('Scryfall');
+  const c=await response.json();
+  if(!matchesCardName(c,name))throw Error('Name not found');
+  return c;
+ }
+ if(!response.ok)throw Error('Scryfall');
+ return response.json();
+}
 function fetchCommander(name){
- if(!commanderCache.has(name))commanderCache.set(name,fetch('https://api.scryfall.com/cards/named?exact='+encodeURIComponent(name)).then(r=>{if(!r.ok)throw Error('Scryfall');return r.json()}).then(c=>{const images=c.image_uris||c.card_faces?.[0]?.image_uris||{};return {image:images.normal||images.large,large:images.large||images.normal,url:c.scryfall_uri}}).catch(e=>{commanderCache.delete(name);throw e}));
+ if(!commanderCache.has(name))commanderCache.set(name,lookupCommander(name).then(c=>{const images=c.image_uris||c.card_faces?.[0]?.image_uris||{};return {image:images.normal||images.large,large:images.large||images.normal,url:c.scryfall_uri}}).catch(e=>{commanderCache.delete(name);throw e}));
  return commanderCache.get(name);
 }
 function showCommander(d){
