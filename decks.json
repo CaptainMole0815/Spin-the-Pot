@@ -190,67 +190,78 @@
       "name": "Clue Generator Morska",
       "commander": "Morska, Undersea Sleuth",
       "colors": "GWU",
-      "url": "https://moxfield.com/decks/XsKiAf7GEHSPW_wMtdpcgA"
+      "url": "https://moxfield.com/decks/XsKiAf7GEHSPW_wMtdpcgA",
+      "active": true
     },
     {
       "name": "Edward Treasure Hunter",
       "commander": "Edward Kenway",
       "colors": "UBR",
-      "url": "https://moxfield.com/decks/a7Z3RTPGVUmkM6DL2Y4QqA"
+      "url": "https://moxfield.com/decks/a7Z3RTPGVUmkM6DL2Y4QqA",
+      "active": true
     },
     {
       "name": "Saheeli Energie",
       "commander": "Saheeli, Radiant Creator",
       "colors": "GUR",
-      "url": "https://moxfield.com/decks/X8KiAfe_pHWmPrLkmoyg9w"
+      "url": "https://moxfield.com/decks/X8KiAfe_pHWmPrLkmoyg9w",
+      "active": true
     },
     {
       "name": "Feel Nature's Wrath",
       "commander": "Multani, Yavimaya's Avatar",
       "colors": "G",
-      "url": "https://moxfield.com/decks/T8OiATCBtn6jPtqb7r1gMw"
+      "url": "https://moxfield.com/decks/T8OiATCBtn6jPtqb7r1gMw",
+      "active": true
     },
     {
       "name": "Rsing from the depths",
       "commander": "Kiora, Sovereign of the Deep",
       "colors": "GU",
-      "url": "https://moxfield.com/decks/T8OiATL4J3qIPQ2ZgdV44g"
+      "url": "https://moxfield.com/decks/T8OiATL4J3qIPQ2ZgdV44g",
+      "active": true
     },
     {
       "name": "Flamewar",
       "commander": "Flamewar, Brash Veteran",
       "colors": "BR",
-      "url": "https://moxfield.com/decks/ssOiAf04gXy_eTGKyoVxeA"
+      "url": "https://moxfield.com/decks/ssOiAf04gXy_eTGKyoVxeA",
+      "active": true
     },
     {
       "name": "Golems and one Elephant",
       "commander": "Malcator, Purity Overseer",
       "colors": "WU",
-      "url": "https://moxfield.com/decks/tMOiAXgwvnqtyb3ZlCIXCg"
+      "url": "https://moxfield.com/decks/tMOiAXgwvnqtyb3ZlCIXCg",
+      "active": true
     },
     {
       "name": "Hellish Madness",
       "commander": "Blim, Comedic Genius",
       "colors": "BR",
-      "url": "https://moxfield.com/decks/qMOiAU68q3mmUTp3SwozBw"
+      "url": "https://moxfield.com/decks/qMOiAU68q3mmUTp3SwozBw",
+      "active": true
     },
     {
       "name": "Raphael the Dealmaker",
       "commander": "Raphael, Fiendish Savior",
       "colors": "BR",
-      "url": "https://moxfield.com/decks/sMOiAY-oy3GNr7RDw7aTlw"
+      "url": "https://moxfield.com/decks/sMOiAY-oy3GNr7RDw7aTlw",
+      "active": true
     },
     {
       "name": "The many Faces of Roalesk",
       "commander": "Roalesk, Apex Hybrid",
       "colors": "GU",
-      "url": "https://moxfield.com/decks/p8OiAWbxgn2ibEaAdnC7mg"
+      "url": "https://moxfield.com/decks/p8OiAWbxgn2ibEaAdnC7mg",
+      "active": true
     },
     {
       "name": "Wolfpack",
       "commander": "Chief of the Wilds",
       "colors": "BG",
-      "url": "https://moxfield.com/decks/s8OiAe4aqXObqFvD2pptjA"
+      "url": "https://moxfield.com/decks/s8OiAe4aqXObqFvD2pptjA",
+      "active": true
     }
   ],
   "b3": [
@@ -258,74 +269,71 @@
       "name": "Cyclonus Takes the Initiative",
       "commander": "Cyclonus, the Saboteur",
       "colors": "UB",
-      "url": "https://moxfield.com/decks/YsKiAbzZbHeNH0jULKk0gQ"
+      "url": "https://moxfield.com/decks/YsKiAbzZbHeNH0jULKk0gQ",
+      "active": false
     },
     {
       "name": "Salt Extractor 2000",
       "commander": "Tokka & Rahzar, Terrible Twos",
       "colors": "BR",
-      "url": "https://moxfield.com/decks/YsKiAQF4P3aPugU_Bn8V4g"
+      "url": "https://moxfield.com/decks/YsKiAQF4P3aPugU_Bn8V4g",
+      "active": false
     },
     {
       "name": "Outlaws rule the World",
       "commander": "Vihaan, Goldwaker",
       "colors": "RWB",
-      "url": "https://moxfield.com/decks/tcOiAd4JBXqrKKfDNagpzQ"
+      "url": "https://moxfield.com/decks/tcOiAd4JBXqrKKfDNagpzQ",
+      "active": false
     },
     {
       "name": "Indestructible Moon Dancer",
       "commander": "Trelasarra, Moon Dancer",
       "colors": "GW",
-      "url": "https://moxfield.com/decks/r8OiAasCmXmFubgJJilMlQ"
+      "url": "https://moxfield.com/decks/r8OiAasCmXmFubgJJilMlQ",
+      "active": true
     },
     {
       "name": "Tyranid Copycat",
       "commander": "Magus Lucea Kane",
       "colors": "GUR",
-      "url": "https://moxfield.com/decks/scOiAZq-AXGLT9pSwwbAlQ"
+      "url": "https://moxfield.com/decks/scOiAZq-AXGLT9pSwwbAlQ",
+      "active": true
     },
     {
       "name": "Radagast Power",
       "commander": "Radagast of Rhosgobel",
       "colors": "G",
-      "url": "https://moxfield.com/decks/fcmiAQerr3WWogoTB0G3tQ"
+      "url": "https://moxfield.com/decks/fcmiAQerr3WWogoTB0G3tQ",
+      "active": true
     },
     {
       "name": "Mother of Mana-Dorks",
       "commander": "Galadriel, Light of Valinor",
       "colors": "WUG",
-      "url": "https://moxfield.com/decks/qcOiAUBumHOZ94Sevb2N-g"
+      "url": "https://moxfield.com/decks/qcOiAUBumHOZ94Sevb2N-g",
+      "active": true
     },
     {
       "name": "No party like destined party",
       "commander": "The Destined Warrior",
       "colors": "WUB",
-      "url": "https://moxfield.com/decks/HdKiASaV-XOLH5OwKHli1w"
+      "url": "https://moxfield.com/decks/HdKiASaV-XOLH5OwKHli1w",
+      "active": true
     },
     {
       "name": "Interdimensional Weebwatch",
       "commander": "Gwen Stacy",
       "colors": "R",
-      "url": "https://moxfield.com/decks/H9KiAVabpH6zPSrmxCPR9w"
+      "url": "https://moxfield.com/decks/H9KiAVabpH6zPSrmxCPR9w",
+      "active": true
     },
     {
       "name": "Hildegunst",
       "commander": "Lorehold, the Historian",
       "colors": "WR",
-      "url": "https://moxfield.com/decks/IdKiAcNJpXqIHJ86UwlIzA"
-    },
-    {
-      "name": "Upside Down",
-      "commander": "Eleven, the Mage",
-      "colors": "WUBRG",
-      "url": "https://moxfield.com/decks/VNKiAQ8g3HGzRjxegfWbUg",
-      "commander2": "Mike, the Dungeon Master"
-    },
-    {
-      "name": "Avatar and Friends",
-      "commander": "Avatar Aang",
-      "colors": "WURG",
-      "url": "https://moxfield.com/decks/UtKiATPo-XKXS-5ltvOGUA"
+      "url": "https://moxfield.com/decks/IdKiAcNJpXqIHJ86UwlIzA",
+      "active": true
     }
   ]
 }
